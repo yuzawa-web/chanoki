@@ -29,7 +29,8 @@ index.html の中を「▼要確認」で検索すると、足す場所がわか
 3. 体験入居など、ご入居以外のかたち
 4. パンフレット・重要事項説明書のPDF
 5. お部屋に備え付けの設備
-6. Instagram：アカウントが2つあり（@chano_kis_neighbor／@chanoki_01）、今は両方のボタンを置いています
+
+Instagram は @chanoki_01 だけを載せています（@chano_kis_neighbor は載せない・2026-12-15 決定）。
 
 ## 公開する前に
 
