@@ -22,7 +22,7 @@
   ■ 与野中央にあって、茶の木ではまだ確認できていないため外したもの
      （「▼要確認」で検索すると場所がわかります）
      ① 往診の医師・医療処置対応一覧　② ほかの年間行事　③ 体験入居などのかたち
-     ④ パンフレット・重要事項説明書のPDF　⑤ お部屋の備え付けの設備
+     ④ 重要事項説明書のPDF（パンフレットは「準備中」の表示にしています）　⑤ お部屋の備え付けの設備
   ■ あとで差し替える場所は「▼差し替え」で検索してください。
      ① 問い合わせページのアドレス　② 求人情報のアドレス
 ========================================================================
@@ -1400,6 +1400,15 @@ table.fee tbody tr.total th, table.fee tbody tr.total td{
 .pamph__arrow{ flex:none; margin-left:22px; width:30px; height:30px; color:var(--accent); }
 .pamph__arrow svg{ width:100%; height:100%; }
 .pamph__note{ margin-top:1em; font-size:.88rem; color:var(--ink-soft); }
+/* パンフレット「準備中」（2026-12-15）。押せないので、色を変えず矢印も出しません */
+.pamph--soon{ cursor:default; }
+.pamph--soon .pamph__text{ flex:1; }
+.pamph--soon:hover{ background:var(--bg); border-color:var(--line, #ddd); }
+.pamph--soon:active{ transform:none; }
+.pamph__soon{ flex:none; margin-left:18px; padding:.35em .9em; border-radius:999px;
+  background:var(--c3-bg); color:var(--c3-ink); font-size:.85rem; font-weight:700; white-space:nowrap; }
+@media (max-width:560px){ .pamph__soon{ align-self:center; margin-left:8px; } }
+
 @media (max-width:560px){
   .pamph{ gap:14px; padding:18px; align-items:flex-start; }
   .pamph__icon{ width:44px; height:44px; padding:9px; }
@@ -2234,7 +2243,25 @@ body > div.callbar{
       <p class="svc-cta__note">ご本人の状態がわからない段階でも、ご家族だけでもご相談いただけます。</p>
     </div>
 
-    <!-- ▼要確認：パンフレットのPDFがあれば、与野中央のページと同じ形で「施設パンフレットを見る」を足してください -->
+    <!-- ===== パンフレット（準備中・2026-12-15） =====
+         PDFができたら、この <div> を <a class="pamph" id="btn-pdf-pamphlet" href="ファイル名.pdf" target="_blank" rel="noopener"> に
+         変え、「準備中」の文字を与野中央のページと同じ形（PDF ／ 容量 ／ ページ数）に書き換えてください。 -->
+    <div class="pamph pamph--soon" aria-disabled="true">
+      <span class="pamph__icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
+             stroke-linecap="round" stroke-linejoin="round">
+          <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+          <path d="M14 2v6h6"/><path d="M9 13h6"/><path d="M9 17h4"/>
+        </svg>
+      </span>
+      <span class="pamph__text">
+        <span class="pamph__eyebrow">ご検討の材料に</span>
+        <strong class="pamph__name">施設パンフレット</strong>
+        <span class="pamph__meta">できあがりしだい、ここからご覧いただけます。</span>
+      </span>
+      <span class="pamph__soon">準備中</span>
+    </div>
+    <p class="pamph__note">お急ぎの方には、お電話でご案内いたします。</p>
   </div>
 </section>
 
